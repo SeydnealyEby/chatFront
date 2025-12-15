@@ -18,7 +18,9 @@ import SendRoundedIcon from "@mui/icons-material/SendRounded";
 import MoreVertIcon from "@mui/icons-material/MoreVert";
 import SearchIcon from "@mui/icons-material/Search";
 
-const API_URL = "http://127.0.0.1:8000/ask/"; // Django API
+const API_URL = "https://nirdapi.midnightdevs.online/ask/"; // Django API
+
+//"MElSq4kG_xfxO7K6ibOhoMsII-OsToH4SZC-1dYC05Y"
 
 // 🎨 Thème façon WhatsApp
 const theme = createTheme({
@@ -139,7 +141,7 @@ export default function App() {
             >
               <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
                 <Avatar
-                  src="http://127.0.0.1:8000/media/images/chatbot-icon.avif"
+                src="https://nirdapi.midnightdevs.online/media/images/chatbot-icon.avif"
                   alt="Patoche"
                   sx={{ width: 44, height: 44 }}
                 />
